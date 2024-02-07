@@ -10,7 +10,7 @@ Ibuprofen, a nonsteroidal anti-inflammatory drug (NSAID), is widely used to reli
 
 ## **Understanding Nurofen**
 
-Nurofen is a brand name for a range of medications that contain ibuprofen as the active ingredient. Essentially, Nurofen is Ibuprofen marketed under a specific brand name. It offers the same benefits as generic Ibuprofen, providing relief from pain, inflammation, and fever.
+[Nurofen](https://www.reachpharmacy.com/brand/nurofen) is a brand name for a range of medications that contain ibuprofen as the active ingredient. Essentially, Nurofen is Ibuprofen marketed under a specific brand name. It offers the same benefits as generic Ibuprofen, providing relief from pain, inflammation, and fever.
 
 ## **Can Ibuprofen and Nurofen be taken together?**
 
